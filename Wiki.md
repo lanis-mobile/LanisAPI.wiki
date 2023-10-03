@@ -1,0 +1,1 @@
+Welcome to the LanisAPI wiki! Everything will be here documented.
