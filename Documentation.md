@@ -45,7 +45,7 @@ Returns the *whole* substitution plan of the current day.
 
 ***
 
-**`get_calendar(start, end)`**
+**`get_calendar(start, end, json = True)`**
 
 *`url` https://start.schulportal.hessen.de/kalender.php*
 
@@ -62,6 +62,10 @@ Start date in `datetime`
 `end`
 
 End date in `datetime`
+
+`json` default is True
+
+Returns `Json` with every property instead of the limited `CalendarData`.
 
 Returns the calendar events between the start and end date.
 
